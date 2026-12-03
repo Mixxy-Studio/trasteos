@@ -1,0 +1,1928 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trasteos Triple A | Trasteos y Mudanzas Rápidas en Medellín</title>
+    <meta
+      name="description"
+      content="Trasteos rápidos, seguros y económicos en Medellín. Cotiza en línea en segundos y contrata por WhatsApp o llamada. Conductor + ayudantes, carro propio."
+    />
+    <meta
+      name="keywords"
+      content="trasteos Medellín, mudanzas Medellín, trasteos económicos, flete Medellín, mudanza apartamento Medellín"
+    />
+    <link
+      rel="canonical"
+      href="https://mixxy-studio.github.io/trasteos-triple-a/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Trasteos Triple A | Trasteos rápidos en Medellín"
+    />
+    <meta
+      property="og:description"
+      content="Cotiza tu trasteo en segundos. Rápidos, seguros y económicos en Medellín y área metropolitana."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                yellow: "#FFC107",
+                dark: "#1A1A1A",
+                gray: "#2A2A2A",
+                light: "#F5F5F5",
+              },
+              wa: "#25D366",
+            },
+            fontFamily: { sans: ["Inter", "sans-serif"] },
+            animation: {
+              "speed-line": "speedLine 1.2s linear infinite",
+              "fade-up": "fadeUp 0.6s ease-out forwards",
+              "pulse-ring": "pulseRing 2s ease-out infinite",
+            },
+            keyframes: {
+              speedLine: {
+                "0%": { transform: "translateX(-100%)" },
+                "100%": { transform: "translateX(100%)" },
+              },
+              fadeUp: {
+                "0%": { opacity: "0", transform: "translateY(20px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+              pulseRing: {
+                "0%": { transform: "scale(0.95)", opacity: "0.7" },
+                "70%": { transform: "scale(1.1)", opacity: "0" },
+                "100%": { transform: "scale(1.1)", opacity: "0" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      /* Reveal on scroll */
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Speed stripes hero */
+      .speed-stripe {
+        position: absolute;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #ffc107, transparent);
+        animation: speedLine 1.5s linear infinite;
+        opacity: 0.5;
+      }
+
+      /* Counter */
+      .counter-num {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Accordion */
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+      }
+      .faq-item.open .faq-answer {
+        max-height: 300px;
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
+      }
+      .faq-icon {
+        transition: transform 0.3s ease;
+      }
+
+      /* Cotizador card */
+      .quote-card {
+        backdrop-filter: blur(8px);
+      }
+
+      /* Botón flotante pulso */
+      .pulse-btn::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 9999px;
+        background: #25d366;
+        animation: pulseRing 2s ease-out infinite;
+        z-index: -1;
+      }
+
+      select,
+      input {
+        appearance: none;
+      }
+
+      /* Sticky mobile CTA */
+      @media (max-width: 768px) {
+        body {
+          padding-bottom: 76px;
+        }
+      }
+
+      /* Ocultar scrollbar en chips */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Trasteos Triple A",
+        "description": "Servicio de trasteos y mudanzas rápidas en Medellín y área metropolitana. Conductor y ayudantes profesionales.",
+        "telephone": "+573044854616",
+        "areaServed": {
+          "@type": "City",
+          "name": "Medellín"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Medellín",
+          "addressRegion": "Antioquia",
+          "addressCountry": "CO"
+        },
+        "priceRange": "$$",
+        "openingHours": "Mo-Su 06:00-21:00",
+        "sameAs": []
+      }
+    </script>
+  </head>
+
+  <body class="bg-brand-light text-brand-dark antialiased">
+    <!-- ===================== HEADER ===================== -->
+    <header
+      class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md text-white shadow-lg"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3"
+      >
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 shrink-0">
+          <div
+            class="w-9 h-9 rounded-lg bg-brand-yellow flex items-center justify-center font-black text-brand-dark text-lg"
+          >
+            A
+          </div>
+          <div class="leading-tight">
+            <span class="block font-extrabold text-base tracking-tight"
+              >Trasteos <span class="text-brand-yellow">Triple A</span></span
+            >
+            <span
+              class="block text-[10px] text-gray-400 font-medium tracking-wider uppercase"
+              >Medellín</span
+            >
+          </div>
+        </a>
+
+        <!-- Nav desktop -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a
+            href="#cotizador"
+            class="hover:text-brand-yellow transition"
+            data-i18n="nav.quote"
+            >Cotizar</a
+          >
+          <a
+            href="#servicios"
+            class="hover:text-brand-yellow transition"
+            data-i18n="nav.services"
+            >Servicios</a
+          >
+          <a
+            href="#cobertura"
+            class="hover:text-brand-yellow transition"
+            data-i18n="nav.coverage"
+            >Cobertura</a
+          >
+          <a
+            href="#faq"
+            class="hover:text-brand-yellow transition"
+            data-i18n="nav.faq"
+            >FAQ</a
+          >
+        </nav>
+
+        <!-- Acciones -->
+        <div class="flex items-center gap-2">
+          <button
+            id="langToggle"
+            class="text-xs font-bold px-2.5 py-1.5 rounded-md border border-white/20 hover:bg-white/10 transition"
+            aria-label="Cambiar idioma"
+          >
+            <span id="langLabel">EN</span>
+          </button>
+          <a
+            href="tel:+573044854616"
+            class="hidden sm:flex items-center gap-2 bg-brand-yellow text-brand-dark font-bold text-sm px-4 py-2 rounded-lg hover:brightness-110 transition active:scale-95"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+              />
+            </svg>
+            <span data-i18n="header.call">Llamar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="relative overflow-hidden bg-brand-dark text-white">
+      <!-- Stripes velocidad -->
+      <div class="absolute inset-0 pointer-events-none opacity-30">
+        <div
+          class="speed-stripe"
+          style="top: 20%; width: 80%; animation-delay: 0s"
+        ></div>
+        <div
+          class="speed-stripe"
+          style="top: 45%; width: 60%; animation-delay: 0.4s"
+        ></div>
+        <div
+          class="speed-stripe"
+          style="top: 70%; width: 90%; animation-delay: 0.8s"
+        ></div>
+        <div
+          class="speed-stripe"
+          style="top: 88%; width: 50%; animation-delay: 0.2s"
+        ></div>
+      </div>
+
+      <div
+        class="relative max-w-6xl mx-auto px-4 pt-10 pb-12 md:pt-16 md:pb-20 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <!-- Texto -->
+        <div>
+          <div
+            class="inline-flex items-center gap-2 bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-bold px-3 py-1.5 rounded-full mb-5"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-brand-yellow animate-pulse"
+            ></span>
+            <span data-i18n="hero.badge">Disponibles hoy en Medellín</span>
+          </div>
+
+          <h1
+            class="text-4xl md:text-5xl font-black leading-[1.05] tracking-tight mb-4"
+          >
+            <span data-i18n="hero.title1">Trasteos rápidos</span><br />
+            <span class="text-brand-yellow" data-i18n="hero.title2"
+              >y sin complicaciones</span
+            >
+          </h1>
+
+          <p
+            class="text-gray-300 text-base md:text-lg mb-6 max-w-md"
+            data-i18n="hero.subtitle"
+          >
+            Cotiza tu trasteo en segundos. Conductor y ayudantes profesionales,
+            carro propio y cobertura en toda Medellín y área metropolitana.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 mb-6">
+            <a
+              href="#cotizador"
+              class="flex items-center justify-center gap-2 bg-brand-yellow text-brand-dark font-extrabold text-base px-6 py-3.5 rounded-xl hover:brightness-110 transition active:scale-95 shadow-lg shadow-brand-yellow/20"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+              <span data-i18n="hero.cta1">Cotizar ahora</span>
+            </a>
+            <a
+              href="https://wa.me/573044854616?text=Hola%2C%20quiero%20cotizar%20un%20trasteo%20en%20Medell%C3%ADn"
+              target="_blank"
+              rel="noopener"
+              class="flex items-center justify-center gap-2 bg-wa text-white font-bold text-base px-6 py-3.5 rounded-xl hover:brightness-110 transition active:scale-95"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              <span data-i18n="hero.cta2">WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Confianza -->
+          <div
+            class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-gray-400 font-medium"
+          >
+            <span class="flex items-center gap-1.5"
+              ><svg
+                class="w-4 h-4 text-brand-yellow"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                  clip-rule="evenodd"
+                /></svg
+              ><span data-i18n="hero.trust1">Conductor + ayudantes</span></span
+            >
+            <span class="flex items-center gap-1.5"
+              ><svg
+                class="w-4 h-4 text-brand-yellow"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                  clip-rule="evenodd"
+                /></svg
+              ><span data-i18n="hero.trust2">Carro propio</span></span
+            >
+            <span class="flex items-center gap-1.5"
+              ><svg
+                class="w-4 h-4 text-brand-yellow"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                  clip-rule="evenodd"
+                /></svg
+              ><span data-i18n="hero.trust3">Precio justo</span></span
+            >
+          </div>
+        </div>
+
+        <!-- Card lateral / preview cotizador -->
+        <div class="relative">
+          <div
+            class="absolute -inset-4 bg-brand-yellow/10 rounded-3xl blur-2xl"
+          ></div>
+          <div
+            class="relative bg-brand-gray/80 border border-white/10 rounded-2xl p-5 md:p-6 shadow-2xl"
+          >
+            <div class="flex items-center justify-between mb-4">
+              <span
+                class="text-xs font-bold text-brand-yellow uppercase tracking-wider"
+                data-i18n="hero.card.title"
+                >Cotización express</span
+              >
+              <span
+                class="text-[10px] text-gray-400"
+                data-i18n="hero.card.badge"
+                >≈ 30 seg</span
+              >
+            </div>
+            <div class="space-y-2.5 text-sm">
+              <div class="flex items-center gap-3 bg-white/5 rounded-lg p-2.5">
+                <div
+                  class="w-8 h-8 rounded-md bg-brand-yellow/20 flex items-center justify-center text-brand-yellow font-black text-xs shrink-0"
+                >
+                  A
+                </div>
+                <div class="min-w-0">
+                  <p
+                    class="text-gray-400 text-[10px] uppercase font-bold"
+                    data-i18n="hero.card.from"
+                  >
+                    Desde
+                  </p>
+                  <p class="text-white font-medium truncate" id="previewFrom">
+                    Laureles
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 bg-white/5 rounded-lg p-2.5">
+                <div
+                  class="w-8 h-8 rounded-md bg-wa/20 flex items-center justify-center text-wa font-black text-xs shrink-0"
+                >
+                  B
+                </div>
+                <div class="min-w-0">
+                  <p
+                    class="text-gray-400 text-[10px] uppercase font-bold"
+                    data-i18n="hero.card.to"
+                  >
+                    Hacia
+                  </p>
+                  <p class="text-white font-medium truncate" id="previewTo">
+                    El Poblado
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-center justify-between bg-brand-yellow rounded-lg p-3 mt-2"
+              >
+                <span
+                  class="text-brand-dark font-bold text-xs uppercase"
+                  data-i18n="hero.card.estimate"
+                  >Estimado</span
+                >
+                <span
+                  class="text-brand-dark font-black text-xl counter-num"
+                  id="previewPrice"
+                  >$95.000</span
+                >
+              </div>
+            </div>
+            <p
+              class="text-[10px] text-gray-500 mt-3 leading-relaxed"
+              data-i18n="hero.card.note"
+            >
+              *Valor referencial. Precio final sujeto a confirmación.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BARRA STATS ===================== -->
+    <section class="bg-brand-yellow text-brand-dark">
+      <div
+        class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-3 gap-3 text-center"
+      >
+        <div>
+          <p
+            class="text-2xl md:text-3xl font-black counter-num"
+            data-count="500"
+          >
+            0
+          </p>
+          <p
+            class="text-[10px] md:text-xs font-bold uppercase tracking-wider"
+            data-i18n="stats.moves"
+          >
+            Trasteos realizados
+          </p>
+        </div>
+        <div class="border-x border-brand-dark/20">
+          <p
+            class="text-2xl md:text-3xl font-black counter-num"
+            data-count="100"
+          >
+            0
+          </p>
+          <p
+            class="text-[10px] md:text-xs font-bold uppercase tracking-wider"
+            data-i18n="stats.satisfaction"
+          >
+            % Satisfacción
+          </p>
+        </div>
+        <div>
+          <p class="text-2xl md:text-3xl font-black counter-num" data-count="7">
+            0
+          </p>
+          <p
+            class="text-[10px] md:text-xs font-bold uppercase tracking-wider"
+            data-i18n="stats.days"
+          >
+            Días a la semana
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COTIZADOR ===================== -->
+    <section id="cotizador" class="py-12 md:py-20 bg-brand-light">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="text-center mb-8">
+          <span
+            class="inline-block bg-brand-dark text-brand-yellow text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider"
+            data-i18n="quote.badge"
+            >Herramienta</span
+          >
+          <h2
+            class="text-3xl md:text-4xl font-black tracking-tight mb-2"
+            data-i18n="quote.title"
+          >
+            Cotiza tu trasteo en 3 pasos
+          </h2>
+          <p class="text-gray-600 max-w-lg mx-auto" data-i18n="quote.subtitle">
+            Selecciona origen, destino y volumen. Te damos un estimado al
+            instante.
+          </p>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl shadow-xl p-5 md:p-8 border border-gray-100"
+        >
+          <!-- PASO 1: Ruta -->
+          <div class="mb-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="w-6 h-6 rounded-full bg-brand-dark text-brand-yellow text-xs font-black flex items-center justify-center shrink-0"
+                >1</span
+              >
+              <h3
+                class="font-bold text-sm uppercase tracking-wide"
+                data-i18n="quote.step1"
+              >
+                Ruta
+              </h3>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label
+                  class="block text-xs font-semibold text-gray-500 mb-1"
+                  data-i18n="quote.from"
+                  >Zona de salida</label
+                >
+                <select
+                  id="zoneFrom"
+                  class="w-full bg-brand-light border border-gray-200 rounded-lg px-3 py-2.5 text-sm font-medium focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow outline-none transition"
+                ></select>
+              </div>
+              <div>
+                <label
+                  class="block text-xs font-semibold text-gray-500 mb-1"
+                  data-i18n="quote.to"
+                  >Zona de llegada</label
+                >
+                <select
+                  id="zoneTo"
+                  class="w-full bg-brand-light border border-gray-200 rounded-lg px-3 py-2.5 text-sm font-medium focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow outline-none transition"
+                ></select>
+              </div>
+            </div>
+            <p class="text-[11px] text-gray-400 mt-2 flex items-center gap-1">
+              <svg
+                class="w-3.5 h-3.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+              <span data-i18n="quote.route.note"
+                >Distancia estimada por zona aproximada.</span
+              >
+            </p>
+          </div>
+
+          <!-- PASO 2: Volumen -->
+          <div class="mb-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="w-6 h-6 rounded-full bg-brand-dark text-brand-yellow text-xs font-black flex items-center justify-center shrink-0"
+                >2</span
+              >
+              <h3
+                class="font-bold text-sm uppercase tracking-wide"
+                data-i18n="quote.step2"
+              >
+                Volumen del trasteo
+              </h3>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-2" id="volumeGroup">
+              <!-- generado por JS -->
+            </div>
+          </div>
+
+          <!-- PASO 3: Extras -->
+          <div class="mb-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="w-6 h-6 rounded-full bg-brand-dark text-brand-yellow text-xs font-black flex items-center justify-center shrink-0"
+                >3</span
+              >
+              <h3
+                class="font-bold text-sm uppercase tracking-wide"
+                data-i18n="quote.step3"
+              >
+                Extras (opcional)
+              </h3>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-2" id="extrasGroup">
+              <!-- generado por JS -->
+            </div>
+          </div>
+
+          <!-- Resultado -->
+          <div class="bg-brand-dark text-white rounded-xl p-5">
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4"
+            >
+              <div>
+                <p
+                  class="text-[10px] uppercase font-bold text-gray-400 tracking-wider"
+                  data-i18n="quote.result.label"
+                >
+                  Estimado del trasteo
+                </p>
+                <p
+                  class="text-4xl font-black counter-num text-brand-yellow"
+                  id="totalPrice"
+                >
+                  $0
+                </p>
+                <p class="text-[11px] text-gray-400 mt-1" id="summaryLine">—</p>
+              </div>
+              <div class="flex gap-2">
+                <a
+                  id="waBtn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-wa text-white font-bold text-sm px-4 py-3 rounded-lg hover:brightness-110 transition active:scale-95"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                    />
+                  </svg>
+                  <span data-i18n="quote.result.wa">Contratar</span>
+                </a>
+              </div>
+            </div>
+            <p
+              class="text-[10px] text-gray-500 leading-relaxed"
+              data-i18n="quote.result.note"
+            >
+              *Precio estimado. El valor final se confirma por WhatsApp según el
+              volumen real, accesos y pisos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section id="servicios" class="py-12 md:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-10 reveal">
+          <h2
+            class="text-3xl md:text-4xl font-black tracking-tight mb-2"
+            data-i18n="services.title"
+          >
+            Nuestros servicios
+          </h2>
+          <p
+            class="text-gray-600 max-w-lg mx-auto"
+            data-i18n="services.subtitle"
+          >
+            Nos adaptamos al tamaño de tu mudanza.
+          </p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="reveal bg-brand-light rounded-2xl p-5 border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-brand-yellow flex items-center justify-center mb-3"
+            >
+              <svg
+                class="w-6 h-6 text-brand-dark"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                />
+              </svg>
+            </div>
+            <h3 class="font-bold text-base mb-1" data-i18n="services.s1.title">
+              Trasteos residenciales
+            </h3>
+            <p class="text-sm text-gray-600" data-i18n="services.s1.desc">
+              Apartamentos, casas y habitaciones. Mudanza completa o parcial.
+            </p>
+          </div>
+          <div
+            class="reveal bg-brand-light rounded-2xl p-5 border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-brand-yellow flex items-center justify-center mb-3"
+            >
+              <svg
+                class="w-6 h-6 text-brand-dark"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                />
+              </svg>
+            </div>
+            <h3 class="font-bold text-base mb-1" data-i18n="services.s2.title">
+              Oficinas y locales
+            </h3>
+            <p class="text-sm text-gray-600" data-i18n="services.s2.desc">
+              Mudanzas empresariales con cuidado de equipos y mobiliario.
+            </p>
+          </div>
+          <div
+            class="reveal bg-brand-light rounded-2xl p-5 border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-brand-yellow flex items-center justify-center mb-3"
+            >
+              <svg
+                class="w-6 h-6 text-brand-dark"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+                />
+              </svg>
+            </div>
+            <h3 class="font-bold text-base mb-1" data-i18n="services.s3.title">
+              Carga puntual
+            </h3>
+            <p class="text-sm text-gray-600" data-i18n="services.s3.desc">
+              ¿Solo un mueble o una caja? También lo movemos.
+            </p>
+          </div>
+          <div
+            class="reveal bg-brand-light rounded-2xl p-5 border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all"
+          >
+            <div
+              class="w-11 h-11 rounded-xl bg-brand-yellow flex items-center justify-center mb-3"
+            >
+              <svg
+                class="w-6 h-6 text-brand-dark"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                />
+              </svg>
+            </div>
+            <h3 class="font-bold text-base mb-1" data-i18n="services.s4.title">
+              Embalaje y protección
+            </h3>
+            <p class="text-sm text-gray-600" data-i18n="services.s4.desc">
+              Cobijas y protección para tus muebles y electrodomésticos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== POR QUÉ ELEGIRNOS ===================== -->
+    <section class="py-12 md:py-20 bg-brand-dark text-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div class="reveal">
+            <h2
+              class="text-3xl md:text-4xl font-black tracking-tight mb-4"
+              data-i18n="why.title"
+            >
+              Velocidad y eficiencia en cada trasteo
+            </h2>
+            <p class="text-gray-400 mb-6" data-i18n="why.subtitle">
+              Somos un equipo pequeño y ágil. Eso significa que tu trasteo se
+              hace rápido, bien y a un precio justo.
+            </p>
+            <div class="space-y-4">
+              <div class="flex gap-3">
+                <div
+                  class="w-9 h-9 rounded-lg bg-brand-yellow/15 flex items-center justify-center shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-brand-yellow"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M13 10V3L4 14h7v7l9-11h-7z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm mb-0.5" data-i18n="why.b1.title">
+                    Respuesta inmediata
+                  </h3>
+                  <p class="text-sm text-gray-400" data-i18n="why.b1.desc">
+                    Atendemos por WhatsApp y llamada. Cotización en minutos.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-3">
+                <div
+                  class="w-9 h-9 rounded-lg bg-brand-yellow/15 flex items-center justify-center shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-brand-yellow"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm mb-0.5" data-i18n="why.b2.title">
+                    Precio justo y transparente
+                  </h3>
+                  <p class="text-sm text-gray-400" data-i18n="why.b2.desc">
+                    Sin sorpresas. Te decimos el valor antes de empezar.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-3">
+                <div
+                  class="w-9 h-9 rounded-lg bg-brand-yellow/15 flex items-center justify-center shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-brand-yellow"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-sm mb-0.5" data-i18n="why.b3.title">
+                    Cuidado de tus cosas
+                  </h3>
+                  <p class="text-sm text-gray-400" data-i18n="why.b3.desc">
+                    Protegemos muebles y electrodomésticos durante el traslado.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal grid grid-cols-2 gap-3">
+            <div class="bg-brand-gray rounded-xl p-4 border border-white/10">
+              <p
+                class="text-3xl font-black text-brand-yellow counter-num"
+                data-count="30"
+              >
+                0
+              </p>
+              <p class="text-xs text-gray-400 mt-1" data-i18n="why.stat1">
+                min promedio de respuesta
+              </p>
+            </div>
+            <div class="bg-brand-gray rounded-xl p-4 border border-white/10">
+              <p
+                class="text-3xl font-black text-brand-yellow counter-num"
+                data-count="3"
+              >
+                0
+              </p>
+              <p class="text-xs text-gray-400 mt-1" data-i18n="why.stat2">
+                trasteos diarios disponibles
+              </p>
+            </div>
+            <div
+              class="bg-brand-gray rounded-xl p-4 border border-white/10 col-span-2"
+            >
+              <p class="text-3xl font-black text-brand-yellow">
+                Medellín <span class="text-lg">&amp; área metropolitana</span>
+              </p>
+              <p class="text-xs text-gray-400 mt-1" data-i18n="why.stat3">
+                Cobertura completa
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COBERTURA ===================== -->
+    <section id="cobertura" class="py-12 md:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2
+          class="text-3xl md:text-4xl font-black tracking-tight mb-2 reveal"
+          data-i18n="coverage.title"
+        >
+          Cobertura en Medellín
+        </h2>
+        <p class="text-gray-600 mb-8 reveal" data-i18n="coverage.subtitle">
+          Cubrimos toda la ciudad y el área metropolitana.
+        </p>
+        <div class="flex flex-wrap justify-center gap-2 reveal">
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Laureles</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >El Poblado</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Belén</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Centro</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Robledo</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Castilla</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Aranjuez</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Envigado</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Itagüí</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Sabaneta</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Bello</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >Copacabana</span
+          >
+          <span
+            class="bg-brand-light border border-gray-200 rounded-full px-4 py-2 text-sm font-medium"
+            >La Estrella</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section class="py-12 md:py-20 bg-brand-light">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-10 reveal">
+          <h2
+            class="text-3xl md:text-4xl font-black tracking-tight mb-2"
+            data-i18n="testimonials.title"
+          >
+            Lo que dicen nuestros clientes
+          </h2>
+          <p class="text-gray-600" data-i18n="testimonials.subtitle">
+            Ejemplos de experiencia.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4">
+          <div
+            class="reveal bg-white rounded-2xl p-5 shadow-sm border border-gray-100"
+          >
+            <div class="flex gap-0.5 text-brand-yellow mb-3">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+            </div>
+            <p class="text-sm text-gray-700 mb-3" data-i18n="testimonials.t1">
+              "Rápidos, puntuales y muy cuidadosos con mis muebles. Los
+              recomiendo."
+            </p>
+            <p class="text-xs font-bold text-gray-500">— Camila R., Laureles</p>
+          </div>
+          <div
+            class="reveal bg-white rounded-2xl p-5 shadow-sm border border-gray-100"
+          >
+            <div class="flex gap-0.5 text-brand-yellow mb-3">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+            </div>
+            <p class="text-sm text-gray-700 mb-3" data-i18n="testimonials.t2">
+              "Me mudé de un apartamento y todo llegó impecable. Excelente
+              servicio."
+            </p>
+            <p class="text-xs font-bold text-gray-500">— Andrés M., Belén</p>
+          </div>
+          <div
+            class="reveal bg-white rounded-2xl p-5 shadow-sm border border-gray-100"
+          >
+            <div class="flex gap-0.5 text-brand-yellow mb-3">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                />
+              </svg>
+            </div>
+            <p class="text-sm text-gray-700 mb-3" data-i18n="testimonials.t3">
+              "Buena atención y precio. Me ayudaron a mover una oficina
+              pequeña."
+            </p>
+            <p class="text-xs font-bold text-gray-500">
+              — Laura P., El Poblado
+            </p>
+          </div>
+        </div>
+        <p
+          class="text-center text-xs text-gray-400 mt-6"
+          data-i18n="testimonials.note"
+        >
+          *Testimonios de ejemplo para el preview.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="py-12 md:py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4">
+        <div class="text-center mb-8 reveal">
+          <h2
+            class="text-3xl md:text-4xl font-black tracking-tight mb-2"
+            data-i18n="faq.title"
+          >
+            Preguntas frecuentes
+          </h2>
+        </div>
+        <div class="space-y-3" id="faqContainer">
+          <!-- generado por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="py-12 md:py-16 bg-brand-yellow text-brand-dark">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2
+          class="text-3xl md:text-4xl font-black tracking-tight mb-3"
+          data-i18n="final.title"
+        >
+          ¿Listo para tu trasteo?
+        </h2>
+        <p
+          class="text-brand-dark/70 mb-6 font-medium"
+          data-i18n="final.subtitle"
+        >
+          Llámanos o escríbenos por WhatsApp. Respondemos en minutos.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a
+            href="tel:+573044854616"
+            class="flex items-center justify-center gap-2 bg-brand-dark text-white font-extrabold px-8 py-4 rounded-xl hover:brightness-125 transition active:scale-95"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+              />
+            </svg>
+            +57 304 485 4616
+          </a>
+          <a
+            href="https://wa.me/573044854616?text=Hola%2C%20quiero%20cotizar%20un%20trasteo%20en%20Medell%C3%ADn"
+            target="_blank"
+            rel="noopener"
+            class="flex items-center justify-center gap-2 bg-wa text-white font-extrabold px-8 py-4 rounded-xl hover:brightness-110 transition active:scale-95"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+              />
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-brand-dark text-gray-400 py-8">
+      <div class="max-w-6xl mx-auto px-4">
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-4"
+        >
+          <div class="flex items-center gap-2">
+            <div
+              class="w-8 h-8 rounded-lg bg-brand-yellow flex items-center justify-center font-black text-brand-dark"
+            >
+              A
+            </div>
+            <span class="font-extrabold text-white"
+              >Trasteos <span class="text-brand-yellow">Triple A</span></span
+            >
+          </div>
+          <div class="flex gap-3">
+            <a
+              href="https://wa.me/573044854616"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              class="w-9 h-9 rounded-full bg-white/5 hover:bg-wa hover:text-white flex items-center justify-center transition"
+              ><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                /></svg
+            ></a>
+            <a
+              href="#"
+              aria-label="Facebook"
+              class="w-9 h-9 rounded-full bg-white/5 hover:bg-[#1877F2] hover:text-white flex items-center justify-center transition"
+              ><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                /></svg
+            ></a>
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="w-9 h-9 rounded-full bg-white/5 hover:bg-gradient-to-br hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] hover:text-white flex items-center justify-center transition"
+              ><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="border-t border-white/10 mt-6 pt-6 text-center text-xs">
+          <p>
+            &copy; <span id="year"></span> Trasteos Triple A.
+            <span data-i18n="footer.rights"
+              >Todos los derechos reservados.</span
+            >
+          </p>
+          <p class="mt-1 text-[10px] text-gray-600" data-i18n="footer.note">
+            Medellín, Antioquia · Colombia
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================== STICKY MOBILE CTA ===================== -->
+    <div
+      class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-brand-dark border-t border-white/10 p-2 flex gap-2"
+    >
+      <a
+        href="tel:+573044854616"
+        class="flex-1 flex items-center justify-center gap-2 bg-brand-yellow text-brand-dark font-extrabold text-sm py-3 rounded-lg active:scale-95 transition"
+      >
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+          <path
+            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+          />
+        </svg>
+        <span data-i18n="sticky.call">Llamar</span>
+      </a>
+      <a
+        href="https://wa.me/573044854616?text=Hola%2C%20quiero%20cotizar%20un%20trasteo%20en%20Medell%C3%ADn"
+        target="_blank"
+        rel="noopener"
+        class="flex-1 flex items-center justify-center gap-2 bg-wa text-white font-extrabold text-sm py-3 rounded-lg active:scale-95 transition"
+      >
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+          />
+        </svg>
+        <span data-i18n="sticky.wa">WhatsApp</span>
+      </a>
+    </div>
+
+    <!-- WhatsApp flotante desktop -->
+    <a
+      href="https://wa.me/573044854616?text=Hola%2C%20quiero%20cotizar%20un%20trasteo%20en%20Medell%C3%ADn"
+      target="_blank"
+      rel="noopener"
+      class="hidden md:flex fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-wa text-white items-center justify-center shadow-xl pulse-btn hover:scale-110 transition"
+      aria-label="WhatsApp"
+    >
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <!-- ===================== JS ===================== -->
+    <script>
+      /* =========================================================
+   1. CONFIG
+   ========================================================= */
+      const PHONE = "573044854616";
+      const PRICES = {
+        base: 80000, // conductor + 1 ayudante, primeros 5 km
+        perKm: 3000, // km adicional
+        helper2: 25000, // segundo ayudante
+        stairs: 10000, // por piso sin ascensor
+        special: 15000, // nevera / lavadora / mueble grande
+      };
+
+      // Zonas de Medellín con coordenadas aproximadas (para distancia recta * factor)
+      // factor 1.4 ≈ ajuste de ruta real vs. línea recta
+      const ZONES = {
+        laureles: { name: "Laureles", lat: 6.2447, lng: -75.5926 },
+        poblado: { name: "El Poblado", lat: 6.2088, lng: -75.5671 },
+        belen: { name: "Belén", lat: 6.228, lng: -75.6 },
+        centro: { name: "Centro", lat: 6.2518, lng: -75.5636 },
+        robledo: { name: "Robledo", lat: 6.276, lng: -75.59 },
+        castilla: { name: "Castilla", lat: 6.283, lng: -75.58 },
+        aranjuez: { name: "Aranjuez", lat: 6.28, lng: -75.56 },
+        floresta: { name: "Floresta", lat: 6.256, lng: -75.586 },
+        envigado: { name: "Envigado", lat: 6.1759, lng: -75.5878 },
+        itagui: { name: "Itagüí", lat: 6.184, lng: -75.599 },
+        sabaneta: { name: "Sabaneta", lat: 6.151, lng: -75.616 },
+        bello: { name: "Bello", lat: 6.3373, lng: -75.5579 },
+        copacabana: { name: "Copacabana", lat: 6.346, lng: -75.509 },
+        estrella: { name: "La Estrella", lat: 6.157, lng: -75.643 },
+      };
+
+      // Volúmenes (multiplicador sobre tarifa base)
+      const VOLUMES = [
+        { id: "small", mult: 1.0, i18n: "vol.small", emoji: "📦" },
+        { id: "medium", mult: 1.4, i18n: "vol.medium", emoji: "📦📦" },
+        { id: "large", mult: 2.0, i18n: "vol.large", emoji: "🏠" },
+        { id: "xlarge", mult: 2.8, i18n: "vol.xlarge", emoji: "🏡" },
+      ];
+
+      // Extras
+      const EXTRAS = [
+        {
+          id: "helper2",
+          i18n: "extra.helper2",
+          price: PRICES.helper2,
+          type: "fixed",
+        },
+        {
+          id: "special",
+          i18n: "extra.special",
+          price: PRICES.special,
+          type: "fixed",
+        },
+        {
+          id: "stairs1",
+          i18n: "extra.stairs1",
+          price: PRICES.stairs,
+          type: "fixed",
+        },
+        {
+          id: "stairs3",
+          i18n: "extra.stairs3",
+          price: PRICES.stairs * 3,
+          type: "fixed",
+        },
+      ];
+
+      /* =========================================================
+   2. I18N
+   ========================================================= */
+      const I18N = {
+        es: {
+          "nav.quote": "Cotizar",
+          "nav.services": "Servicios",
+          "nav.coverage": "Cobertura",
+          "nav.faq": "FAQ",
+          "header.call": "Llamar",
+          "hero.badge": "Disponibles hoy en Medellín",
+          "hero.title1": "Trasteos rápidos",
+          "hero.title2": "y sin complicaciones",
+          "hero.subtitle":
+            "Cotiza tu trasteo en segundos. Conductor y ayudantes profesionales, carro propio y cobertura en toda Medellín y área metropolitana.",
+          "hero.cta1": "Cotizar ahora",
+          "hero.cta2": "WhatsApp",
+          "hero.trust1": "Conductor + ayudantes",
+          "hero.trust2": "Carro propio",
+          "hero.trust3": "Precio justo",
+          "hero.card.title": "Cotización express",
+          "hero.card.badge": "≈ 30 seg",
+          "hero.card.from": "Desde",
+          "hero.card.to": "Hacia",
+          "hero.card.estimate": "Estimado",
+          "hero.card.note":
+            "*Valor referencial. Precio final sujeto a confirmación.",
+          "stats.moves": "Trasteos realizados",
+          "stats.satisfaction": "% Satisfacción",
+          "stats.days": "Días a la semana",
+          "quote.badge": "Herramienta",
+          "quote.title": "Cotiza tu trasteo en 3 pasos",
+          "quote.subtitle":
+            "Selecciona origen, destino y volumen. Te damos un estimado al instante.",
+          "quote.step1": "Ruta",
+          "quote.step2": "Volumen del trasteo",
+          "quote.step3": "Extras (opcional)",
+          "quote.from": "Zona de salida",
+          "quote.to": "Zona de llegada",
+          "quote.route.note": "Distancia estimada por zona aproximada.",
+          "quote.result.label": "Estimado del trasteo",
+          "quote.result.wa": "Contratar",
+          "quote.result.note":
+            "*Precio estimado. El valor final se confirma por WhatsApp según el volumen real, accesos y pisos.",
+          "services.title": "Nuestros servicios",
+          "services.subtitle": "Nos adaptamos al tamaño de tu mudanza.",
+          "services.s1.title": "Trasteos residenciales",
+          "services.s1.desc":
+            "Apartamentos, casas y habitaciones. Mudanza completa o parcial.",
+          "services.s2.title": "Oficinas y locales",
+          "services.s2.desc":
+            "Mudanzas empresariales con cuidado de equipos y mobiliario.",
+          "services.s3.title": "Carga puntual",
+          "services.s3.desc": "¿Solo un mueble o una caja? También lo movemos.",
+          "services.s4.title": "Embalaje y protección",
+          "services.s4.desc":
+            "Cobijas y protección para tus muebles y electrodomésticos.",
+          "why.title": "Velocidad y eficiencia en cada trasteo",
+          "why.subtitle":
+            "Somos un equipo pequeño y ágil. Eso significa que tu trasteo se hace rápido, bien y a un precio justo.",
+          "why.b1.title": "Respuesta inmediata",
+          "why.b1.desc":
+            "Atendemos por WhatsApp y llamada. Cotización en minutos.",
+          "why.b2.title": "Precio justo y transparente",
+          "why.b2.desc": "Sin sorpresas. Te decimos el valor antes de empezar.",
+          "why.b3.title": "Cuidado de tus cosas",
+          "why.b3.desc":
+            "Protegemos muebles y electrodomésticos durante el traslado.",
+          "why.stat1": "min promedio de respuesta",
+          "why.stat2": "trasteos diarios disponibles",
+          "why.stat3": "Cobertura completa",
+          "coverage.title": "Cobertura en Medellín",
+          "coverage.subtitle":
+            "Cubrimos toda la ciudad y el área metropolitana.",
+          "testimonials.title": "Lo que dicen nuestros clientes",
+          "testimonials.subtitle": "Ejemplos de experiencia.",
+          "testimonials.t1":
+            '"Rápidos, puntuales y muy cuidadosos con mis muebles. Los recomiendo."',
+          "testimonials.t2":
+            '"Me mudé de un apartamento y todo llegó impecable. Excelente servicio."',
+          "testimonials.t3":
+            '"Buena atención y precio. Me ayudaron a mover una oficina pequeña."',
+          "testimonials.note": "*Testimonios de ejemplo para el preview.",
+          "faq.title": "Preguntas frecuentes",
+          "final.title": "¿Listo para tu trasteo?",
+          "final.subtitle":
+            "Llámanos o escríbenos por WhatsApp. Respondemos en minutos.",
+          "footer.rights": "Todos los derechos reservados.",
+          "footer.note": "Medellín, Antioquia · Colombia",
+          "sticky.call": "Llamar",
+          "sticky.wa": "WhatsApp",
+          "vol.small": "1 habitación",
+          "vol.medium": "Apartamento pequeño",
+          "vol.large": "Apartamento grande",
+          "vol.xlarge": "Casa completa",
+          "extra.helper2": "+ 2do ayudante",
+          "extra.special": "+ Nevera/lavadora",
+          "extra.stairs1": "+ 1 piso sin ascensor",
+          "extra.stairs3": "+ 3 pisos sin ascensor",
+          "faq.q1": "¿Cuánto cuesta un trasteo en Medellín?",
+          "faq.a1":
+            "Depende del volumen, la distancia y los accesos. Un trasteo de una habitación con conductor y 1 ayudante suele estar entre $80.000 y $120.000. Usa el cotizador para un estimado inmediato.",
+          "faq.q2": "¿Incluye ayudantes?",
+          "faq.a2":
+            "Sí, el precio base incluye conductor y 1 ayudante. Si necesitas un segundo ayudante, puedes agregarlo en el cotizador.",
+          "faq.q3": "¿Trabajan los fines de semana?",
+          "faq.a3":
+            "Sí, trabajamos de lunes a domingo con reserva previa. Escríbenos por WhatsApp para confirmar disponibilidad.",
+          "faq.q4": "¿Cubren municipios del área metropolitana?",
+          "faq.a4":
+            "Sí: Envigado, Itagüí, Sabaneta, Bello, Copacabana y La Estrella. El precio puede variar por distancia.",
+          "faq.q5": "¿Cómo se paga?",
+          "faq.a5":
+            "Aceptamos efectivo y transferencia (Nequi / Bancolombia). El pago se realiza al finalizar el servicio.",
+          "faq.q6": "¿Protegen los muebles?",
+          "faq.a6":
+            "Sí, usamos cobijas y protectores para muebles y electrodomésticos. Si necesitas embalaje especial, avísanos.",
+        },
+        en: {
+          "nav.quote": "Quote",
+          "nav.services": "Services",
+          "nav.coverage": "Coverage",
+          "nav.faq": "FAQ",
+          "header.call": "Call",
+          "hero.badge": "Available today in Medellín",
+          "hero.title1": "Fast moving",
+          "hero.title2": "made simple",
+          "hero.subtitle":
+            "Get your quote in seconds. Professional driver and helpers, own truck, full coverage across Medellín and metro area.",
+          "hero.cta1": "Get a quote",
+          "hero.cta2": "WhatsApp",
+          "hero.trust1": "Driver + helpers",
+          "hero.trust2": "Own truck",
+          "hero.trust3": "Fair price",
+          "hero.card.title": "Express quote",
+          "hero.card.badge": "≈ 30 sec",
+          "hero.card.from": "From",
+          "hero.card.to": "To",
+          "hero.card.estimate": "Estimate",
+          "hero.card.note":
+            "*Reference price. Final price subject to confirmation.",
+          "stats.moves": "Moves completed",
+          "stats.satisfaction": "% Satisfaction",
+          "stats.days": "Days a week",
+          "quote.badge": "Tool",
+          "quote.title": "Quote your move in 3 steps",
+          "quote.subtitle":
+            "Choose origin, destination and volume. Get an instant estimate.",
+          "quote.step1": "Route",
+          "quote.step2": "Volume",
+          "quote.step3": "Extras (optional)",
+          "quote.from": "Origin zone",
+          "quote.to": "Destination zone",
+          "quote.route.note": "Estimated distance by approximate zone.",
+          "quote.result.label": "Move estimate",
+          "quote.result.wa": "Book",
+          "quote.result.note":
+            "*Estimated price. Final price confirmed by WhatsApp based on actual volume, access and floors.",
+          "services.title": "Our services",
+          "services.subtitle": "We adapt to the size of your move.",
+          "services.s1.title": "Residential moves",
+          "services.s1.desc":
+            "Apartments, houses and rooms. Full or partial move.",
+          "services.s2.title": "Offices & shops",
+          "services.s2.desc":
+            "Business moves with care for equipment and furniture.",
+          "services.s3.title": "Single item",
+          "services.s3.desc":
+            "Just one piece of furniture or a box? We move it too.",
+          "services.s4.title": "Packing & protection",
+          "services.s4.desc":
+            "Blankets and protection for furniture and appliances.",
+          "why.title": "Speed and efficiency on every move",
+          "why.subtitle":
+            "We are a small, agile team. That means your move is done fast, right and at a fair price.",
+          "why.b1.title": "Instant response",
+          "why.b1.desc": "We answer by WhatsApp and phone. Quote in minutes.",
+          "why.b2.title": "Fair, transparent price",
+          "why.b2.desc": "No surprises. We tell you the price before we start.",
+          "why.b3.title": "Care for your things",
+          "why.b3.desc": "We protect furniture and appliances during the move.",
+          "why.stat1": "min avg response",
+          "why.stat2": "daily moves available",
+          "why.stat3": "Full coverage",
+          "coverage.title": "Coverage in Medellín",
+          "coverage.subtitle": "We cover the whole city and metro area.",
+          "testimonials.title": "What our clients say",
+          "testimonials.subtitle": "Sample experiences.",
+          "testimonials.t1":
+            '"Fast, punctual and very careful with my furniture. Highly recommend."',
+          "testimonials.t2":
+            '"I moved apartments and everything arrived perfect. Excellent service."',
+          "testimonials.t3":
+            '"Good service and price. They helped me move a small office."',
+          "testimonials.note": "*Sample testimonials for preview.",
+          "faq.title": "Frequently asked questions",
+          "final.title": "Ready for your move?",
+          "final.subtitle":
+            "Call us or message us on WhatsApp. We reply in minutes.",
+          "footer.rights": "All rights reserved.",
+          "footer.note": "Medellín, Antioquia · Colombia",
+          "sticky.call": "Call",
+          "sticky.wa": "WhatsApp",
+          "vol.small": "1 room",
+          "vol.medium": "Small apartment",
+          "vol.large": "Large apartment",
+          "vol.xlarge": "Full house",
+          "extra.helper2": "+ 2nd helper",
+          "extra.special": "+ Fridge/washer",
+          "extra.stairs1": "+ 1 floor no elevator",
+          "extra.stairs3": "+ 3 floors no elevator",
+          "faq.q1": "How much does a move in Medellín cost?",
+          "faq.a1":
+            "It depends on volume, distance and access. A one-room move with driver and 1 helper is usually between $80,000 and $120,000 COP. Use the quoter for an instant estimate.",
+          "faq.q2": "Are helpers included?",
+          "faq.a2":
+            "Yes, the base price includes driver and 1 helper. If you need a second helper, you can add it in the quoter.",
+          "faq.q3": "Do you work weekends?",
+          "faq.a3":
+            "Yes, we work Monday to Sunday with prior booking. Message us on WhatsApp to confirm availability.",
+          "faq.q4": "Do you cover metro area municipalities?",
+          "faq.a4":
+            "Yes: Envigado, Itagüí, Sabaneta, Bello, Copacabana and La Estrella. Price may vary by distance.",
+          "faq.q5": "How do I pay?",
+          "faq.a5":
+            "We accept cash and bank transfer (Nequi / Bancolombia). Payment is made at the end of the service.",
+          "faq.q6": "Do you protect furniture?",
+          "faq.a6":
+            "Yes, we use blankets and protectors for furniture and appliances. If you need special packing, let us know.",
+        },
+      };
+
+      let lang = localStorage.getItem("lang") || "es";
+
+      /* =========================================================
+   3. UTILIDADES
+   ========================================================= */
+      const fmt = (n) =>
+        "$" + Math.round(n / 1000) * 1000
+          ? "$" + Math.round(n).toLocaleString("es-CO")
+          : "$0";
+
+      function fmtCOP(n) {
+        return "$" + Math.round(n).toLocaleString("es-CO");
+      }
+
+      // Distancia haversine en km
+      function haversine(a, b) {
+        const R = 6371;
+        const dLat = ((b.lat - a.lat) * Math.PI) / 180;
+        const dLng = ((b.lng - a.lng) * Math.PI) / 180;
+        const x =
+          Math.sin(dLat / 2) ** 2 +
+          Math.cos((a.lat * Math.PI) / 180) *
+            Math.cos((b.lat * Math.PI) / 180) *
+            Math.sin(dLng / 2) ** 2;
+        return R * 2 * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
+      }
+
+      /* =========================================================
+   4. ESTADO DEL COTIZADOR
+   ========================================================= */
+      const state = {
+        from: "laureles",
+        to: "poblado",
+        volume: "small",
+        extras: new Set(),
+      };
+
+      /* =========================================================
+   5. RENDER DINÁMICO
+   ========================================================= */
+      function renderZones() {
+        const fromSel = document.getElementById("zoneFrom");
+        const toSel = document.getElementById("zoneTo");
+        const opts = Object.entries(ZONES)
+          .map(([k, z]) => `<option value="${k}">${z.name}</option>`)
+          .join("");
+        fromSel.innerHTML = opts;
+        toSel.innerHTML = opts;
+        fromSel.value = state.from;
+        toSel.value = state.to;
+        fromSel.addEventListener("change", (e) => {
+          state.from = e.target.value;
+          update();
+        });
+        toSel.addEventListener("change", (e) => {
+          state.to = e.target.value;
+          update();
+        });
+      }
+
+      function renderVolumes() {
+        const group = document.getElementById("volumeGroup");
+        group.innerHTML = VOLUMES.map(
+          (v) => `
+    <button data-vol="${v.id}" class="vol-btn flex flex-col items-center gap-1 rounded-xl border-2 p-3 text-center transition ${state.volume === v.id ? "border-brand-yellow bg-brand-yellow/10" : "border-gray-200 bg-white hover:border-brand-yellow/50"}">
+      <span class="text-2xl">${v.emoji}</span>
+      <span class="text-xs font-bold leading-tight" data-i18n="${v.i18n}">${t(v.i18n)}</span>
+    </button>
+  `,
+        ).join("");
+        group.querySelectorAll("[data-vol]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.volume = btn.dataset.vol;
+            renderVolumes();
+            update();
+          });
+        });
+      }
+
+      function renderExtras() {
+        const group = document.getElementById("extrasGroup");
+        group.innerHTML = EXTRAS.map((ex) => {
+          const active = state.extras.has(ex.id);
+          return `
+      <label class="flex items-center gap-3 rounded-xl border-2 p-3 cursor-pointer transition ${active ? "border-brand-yellow bg-brand-yellow/10" : "border-gray-200 bg-white hover:border-brand-yellow/50"}">
+        <input type="checkbox" data-extra="${ex.id}" ${active ? "checked" : ""} class="w-4 h-4 accent-brand-yellow" />
+        <span class="text-sm font-semibold flex-1" data-i18n="${ex.i18n}">${t(ex.i18n)}</span>
+        <span class="text-xs font-bold text-gray-500">${fmtCOP(ex.price)}</span>
+      </label>
+    `;
+        }).join("");
+        group.querySelectorAll("[data-extra]").forEach((cb) => {
+          cb.addEventListener("change", () => {
+            cb.checked
+              ? state.extras.add(cb.dataset.extra)
+              : state.extras.delete(cb.dataset.extra);
+            renderExtras();
+            update();
+          });
+        });
+      }
+
+      function renderFAQ() {
+        const container = document.getElementById("faqContainer");
+        const items = [1, 2, 3, 4, 5, 6]
+          .map(
+            (i) => `
+    <div class="faq-item bg-brand-light rounded-xl border border-gray-100 overflow-hidden">
+      <button class="w-full flex items-center justify-between gap-3 p-4 text-left font-bold text-sm hover:bg-gray-100 transition">
+        <span data-i18n="faq.q${i}">${t("faq.q" + i)}</span>
+        <svg class="faq-icon w-5 h-5 text-brand-yellow shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p class="px-4 pb-4 text-sm text-gray-600" data-i18n="faq.a${i}">${t("faq.a" + i)}</p>
+      </div>
+    </div>
+  `,
+          )
+          .join("");
+        container.innerHTML = items;
+        container.querySelectorAll(".faq-item button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const item = btn.parentElement;
+            const isOpen = item.classList.contains("open");
+            container
+              .querySelectorAll(".faq-item")
+              .forEach((i) => i.classList.remove("open"));
+            if (!isOpen) item.classList.add("open");
+          });
+        });
+      }
+
+      /* =========================================================
+   6. CÁLCULO
+   ========================================================= */
+      function calc() {
+        const fromZ = ZONES[state.from];
+        const toZ = ZONES[state.to];
+        const straightKm = haversine(fromZ, toZ);
+        const routeKm = straightKm * 1.4; // ajuste ruta real
+        const distanceKm = Math.max(routeKm, 1);
+
+        const vol = VOLUMES.find((v) => v.id === state.volume);
+        let total = PRICES.base * vol.mult;
+
+        // km adicionales sobre los 5 incluidos
+        const extraKm = Math.max(0, distanceKm - 5);
+        total += extraKm * PRICES.perKm;
+
+        // extras
+        EXTRAS.forEach((ex) => {
+          if (state.extras.has(ex.id)) total += ex.price;
+        });
+
+        return { total: Math.round(total / 1000) * 1000, distanceKm };
+      }
+
+      function update() {
+        const { total, distanceKm } = calc();
+        document.getElementById("totalPrice").textContent = fmtCOP(total);
+
+        const fromName = ZONES[state.from].name;
+        const toName = ZONES[state.to].name;
+        const volLabel = t(VOLUMES.find((v) => v.id === state.volume).i18n);
+
+        document.getElementById("summaryLine").textContent =
+          `${fromName} → ${toName} · ${volLabel} · ~${distanceKm.toFixed(1)} km`;
+
+        // Preview hero
+        document.getElementById("previewFrom").textContent = fromName;
+        document.getElementById("previewTo").textContent = toName;
+        document.getElementById("previewPrice").textContent = fmtCOP(total);
+
+        // WhatsApp link
+        const extrasTxt =
+          [...state.extras]
+            .map((id) => {
+              const ex = EXTRAS.find((e) => e.id === id);
+              return t(ex.i18n);
+            })
+            .join(", ") || (lang === "es" ? "ninguno" : "none");
+
+        const msg =
+          lang === "es"
+            ? `Hola, quiero cotizar un trasteo:\n\n📍 Origen: ${fromName}\n📍 Destino: ${toName}\n📦 Volumen: ${volLabel}\n➕ Extras: ${extrasTxt}\n📏 Distancia aprox: ${distanceKm.toFixed(1)} km\n💰 Estimado: ${fmtCOP(total)}\n\n¿Me confirman disponibilidad?`
+            : `Hi, I'd like a moving quote:\n\n📍 From: ${fromName}\n📍 To: ${toName}\n📦 Volume: ${volLabel}\n➕ Extras: ${extrasTxt}\n📏 Approx distance: ${distanceKm.toFixed(1)} km\n💰 Estimate: ${fmtCOP(total)}\n\nCan you confirm availability?`;
+
+        document.getElementById("waBtn").href =
+          `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+      }
+
+      /* =========================================================
+   7. I18N APLICAR
+   ========================================================= */
+      function t(key) {
+        return (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
+      }
+
+      function applyLang() {
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.dataset.i18n;
+          el.textContent = t(key);
+        });
+        document.getElementById("langLabel").textContent =
+          lang === "es" ? "EN" : "ES";
+        document.documentElement.lang = lang;
+        document.title =
+          lang === "es"
+            ? "Trasteos Triple A | Trasteos y Mudanzas Rápidas en Medellín"
+            : "Trasteos Triple A | Fast Moving Services in Medellín";
+        renderVolumes();
+        renderExtras();
+        renderFAQ();
+        update();
+      }
+
+      /* =========================================================
+   8. INICIALIZACIÓN
+   ========================================================= */
+      document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        renderZones();
+        renderVolumes();
+        renderExtras();
+        renderFAQ();
+        applyLang();
+
+        // Toggle idioma
+        document.getElementById("langToggle").addEventListener("click", () => {
+          lang = lang === "es" ? "en" : "es";
+          localStorage.setItem("lang", lang);
+          applyLang();
+        });
+
+        // Reveal on scroll
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("visible");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.15 },
+        );
+        document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+        // Contadores
+        const counters = document.querySelectorAll(".counter-num[data-count]");
+        const co = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (!e.isIntersecting) return;
+              const el = e.target;
+              const target = +el.dataset.count;
+              let cur = 0;
+              const step = Math.max(1, Math.ceil(target / 40));
+              const timer = setInterval(() => {
+                cur += step;
+                if (cur >= target) {
+                  cur = target;
+                  clearInterval(timer);
+                }
+                el.textContent = cur;
+              }, 30);
+              co.unobserve(el);
+            });
+          },
+          { threshold: 0.5 },
+        );
+        counters.forEach((c) => co.observe(c));
+      });
+    </script>
+  </body>
+</html>
